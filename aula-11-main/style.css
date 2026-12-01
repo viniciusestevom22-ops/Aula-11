@@ -1,0 +1,41 @@
+/* ===== Aula 11 - Exercício 1: primeira folha de estilos ===== */
+
+/* all 4: títulos principais em maiúsculas e 30px */
+h1 {
+  text-transform: uppercase;
+  font-size: 30px;
+}
+
+/* all 5: primeira letra de todos os parágrafos em maiúscula */
+p::first-letter {
+  text-transform: uppercase;
+}
+
+/* all 6: sem sublinhado ao passar o mouse nos links */
+a:hover {
+  text-decoration: none;
+}
+
+/* all 7: títulos (h1 a h6) centralizados */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  text-align: center;
+}
+
+/* ct 3: remover os bullets da listagem pelo id */
+#primary-list {
+  list-style: none;
+  /* ct 5: centralizar os textos da listagem de TVs */
+  text-align: center;
+}
+
+/* ct 4: imagens centralizadas, largura máxima de 150px */
+img {
+  display: block;
+  margin: 0 auto;
+  max-width: 150px;
+}
